@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+models/*.pkl
+data/raw/*.csv
+data/processed/*.csv
+!data/sample/sample_games.csv
